@@ -1,0 +1,410 @@
+.btn {
+    padding: 8px 16px;
+    background-color: #1e90ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* === IMAGE DE FOND === */
+body {
+    position: relative;
+    min-height: 60vh;
+    background-image: url("../img/federation.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* === OVERLAY NOIR FLOU === */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 160%;
+    background-color: rgb(0, 0, 0,0.55); /* noir transparent */
+    backdrop-filter: blur(6px);           /* flou */
+    -webkit-backdrop-filter: blur(6px);   /* Safari */
+    z-index: 1;
+}
+
+/* === POUR QUE LE CONTENU SOIT AU-DESSUS === */
+header,
+main,
+section,
+nav {
+    position: absolute;
+    z-index: 2;
+}
+
+header {
+    position: absolute;
+    background-color: rgb(255, 255, 255,0.6); 
+    border-radius: 10em;
+    color: oklch(100% 0.00011 271.152);
+    width: 1300px;
+    margin-top: 2em;
+    margin-left: 8em;
+    height: 4em;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    color: #000;
+}
+nav{
+    position: absolute;
+    margin-left: 42em;
+    margin-top: -32px;
+}
+nav ul{
+    position: relative;
+    margin-top: 3.5em;
+}
+.h1{
+    position: absolute;
+    margin-top: 14px;
+    margin-left: 8em;
+}
+nav ul {
+    list-style: none;
+    display: flex;            
+    gap: 20px;                
+    flex-wrap: wrap;          
+    align-items: center;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: background 0.3s, color 0.3s;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: white;
+    color: green;
+}
+
+nav ul li a.btn {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a.btn:hover {
+    background-color: rgb(3, 87, 3);
+    color: white;
+}
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column; 
+        gap: 10px;
+    }
+}
+.logo{
+    position: absolute;
+    height: 50px;
+    border-radius: 70%;
+    margin-left: 190px;
+    margin-top: 8px;
+}
+.d{
+    position: absolute;
+    color: white;
+    margin-left: 15em;
+    margin-top: 9em;
+    width: 890px;
+}
+.div{
+    position: absolute;
+    background-color: rgb(0, 128, 0,0.7);
+    width: 850px;
+    height: 250px;
+    margin-top: 22em;
+    margin-left: 22em;
+    border-radius: 55px;
+}
+.div .act{
+    position: absolute;
+    margin-left: 30em;
+    margin-top: 2em;
+}
+.div .act li{
+    color: white;
+}
+.div video{
+    position: absolute;
+    height: 190px;
+    margin-left: 3em;
+    margin-top: 1.7em;
+}
+.pre{
+    position: absolute;
+    padding: 50px 8%;
+    width: 80%;
+    height: 300px;
+    /* background-color: rgb(0, 128, 0,0.7); */ /* supprimé */
+    margin-top: 50em;
+    margin-left: 10em;
+    border-radius: 45px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* ombre en bas */
+
+}
+.pr{
+    position: absolute;
+    margin-left: 21em;
+    color: black;
+}
+.prd{
+    position: absolute;
+    margin-left: 16em;
+    color: black;
+}
+.prs{
+    position: absolute;
+    margin-left: 16.5em;
+    color: black;
+}
+.pre img{
+    position: absolute;
+    height: 170px;
+    width: 260px;
+    margin-top: 2em;
+}
+.tx{
+    position: absolute;
+    text-align: center;
+    font-size: 12px;
+    margin-left: 28em;
+    margin-top: 9em;
+    color: black;
+}
+
+.vice {
+    position: absolute;
+    padding: 50px 8%;
+    width: 80%;
+    height: 300px;
+    /* background-color: rgb(0, 128, 0,0.7); */ /* supprimé */
+    margin-top: 75em;
+    margin-left: 10em;
+    border-radius: 45px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* ombre en bas */
+}
+
+
+.vice img{
+    position: absolute;
+    height: 170px;
+    width: 260px;
+    margin-top: 2em;
+}
+
+.secr {
+    position: absolute;
+    padding: 50px 8%;
+    width: 80%;
+    height: 300px;
+    /* background-color: rgb(0, 128, 0,0.7); */ /* supprimé */
+    margin-top: 100em;
+    margin-left: 10em;
+    border-radius: 45px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* ombre en bas */
+}
+
+
+.secr img{
+    position: absolute;
+    height: 170px;
+    width: 260px;
+    margin-top: 2em;
+}
+
+.dtn {
+    position: absolute;
+    padding: 50px 8%;
+    width: 80%;
+    height: 300px;
+    /* background-color: rgb(0, 128, 0,0.7); */ /* supprimé */
+    margin-top: 125em;
+    margin-left: 10em;
+    border-radius: 45px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* ombre en bas */
+}
+
+
+.dtn img{
+    position: absolute;
+    height: 170px;
+    width: 260px;
+    margin-top: 2em;
+}
+
+.tx2{
+    position: absolute;
+    text-align: center;
+    font-size: 12px;
+    margin-left: 30em;
+    margin-top: 9em;
+    color: black;
+}
+
+.selec {
+    position: absolute;
+    padding: 50px 8%;
+    width: 80%;
+    height: 300px;
+    /* background-color: rgb(0, 128, 0,0.7); */ /* supprimé */
+    margin-top: 151em;
+    margin-left: 10em;
+    border-radius: 45px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* ombre en bas */
+}
+
+
+.selec img{
+    position: absolute;
+    height: 170px;
+    width: 260px;
+    margin-top: 2em;
+}
+
+
+
+footer{
+      border-top:1px solid #eee;
+      margin-top:44px;
+      padding:24px 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .footer-inner{
+      max-width:var(--max-width);
+      margin:0 auto;
+      padding:0 var(--container-padding);
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    @media (max-width:980px){
+      .hero-inner{grid-template-columns:1fr 1fr}
+      .team-grid{grid-template-columns:repeat(2,1fr)}
+      .news-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:720px){
+      .nav{padding:10px 14px}
+      .hero-inner{grid-template-columns:1fr;gap:18px;padding-bottom:30px}
+      .hero h1{font-size:28px}
+      .hero-card{order:2}
+      .team-grid{grid-template-columns:1fr}
+      .news-grid{grid-template-columns:1fr}
+      header{position:static}
+      .footer-inner{flex-direction:column;align-items:flex-start}
+    }
+
+    .muted{color:var(--muted)}
+
+
+
+    .footer {
+    position: absolute;
+      background: green; /* Vert sportif */
+      color: white;
+      padding: 50px 8% 20px;
+      font-family: Arial, sans-serif;
+      margin-top: 212em;
+  }
+  
+  .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+  }
+  
+  /* ===== SECTIONS ===== */
+  .footer-section {
+      flex: 1;
+      min-width: 230px;
+  }
+  
+  .footer h3 {
+      font-size: 22px;
+      margin-bottom: 15px;
+  }
+  
+  .footer-section h4 {
+      font-size: 18px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid white;
+      display: inline-block;
+      padding-bottom: 5px;
+  }
+  
+  .footer-section p, 
+  .footer-section li, 
+  .footer-section a {
+      font-size: 14px;
+      color: #f7f7f7;
+      line-height: 1.6;
+  }
+  
+  .footer-section ul {
+      list-style: none;
+      padding: 0;
+  }
+  
+  .footer-section ul li {
+      margin: 6px 0;
+  }
+  
+  .footer-section ul li a {
+      text-decoration: none;
+      transition: 0.2s;
+  }
+  
+  .footer-section ul li a:hover {
+      color: #d4ffd6;
+  }
+  
+  /* ===== RÉSEAUX SOCIAUX ===== */
+  .socials a {
+      display: inline-block;
+      margin-right: 10px;
+      background: white;
+      color: #0b8f52;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      text-decoration: none;
+      transition: 0.2s;
+  }
+  
+  .socials a:hover {
+      background: #e4ffe7;
+  }
+  
+  /* ===== COPYRIGHT ===== */
+  .footer-bottom {
+      text-align: center;
+      margin-top: 25px;
+      border-top: 1px solid rgba(255, 255, 255, 0.3);
+      padding-top: 15px;
+  }
+  
+  .footer-bottom p {
+      font-size: 13px;
+  }
